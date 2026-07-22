@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+.modal.toml
+
+# 官方示例仅作本地参考，本仓库运行时不依赖；不推送到 modal001
+modal-examples/
+
+# 本地测试产物
+/tmp/
+*.log
+full_suite/
